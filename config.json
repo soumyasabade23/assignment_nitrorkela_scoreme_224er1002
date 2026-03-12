@@ -1,0 +1,17 @@
+{
+  "loan_approval": {
+    "initial_validation": {
+      "rules": [
+        { "name": "min_income", "field": "income", "op": ">=", "value": 30000 },
+        { "name": "age_check", "field": "age", "op": ">=", "value": 18 }
+      ],
+      "on_success": "credit_bureau_check",
+      "on_failure": "reject"
+    },
+    "credit_bureau_check": {
+      "type": "external",
+      "on_success": "approve",
+      "on_failure": "manual_review"
+    }
+  }
+}

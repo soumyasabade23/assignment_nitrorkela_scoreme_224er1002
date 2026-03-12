@@ -1,0 +1,15 @@
+[
+    {
+        "request_id": "REQ-003",
+        "workflow": "loan_approval",
+        "final_decision": "reject",
+        "rule_trace": [
+            {
+                "stage": "initial_validation",
+                "rule": "min_income",
+                "passed": false
+            }
+        ],
+        "timestamp": "2026-03-12T13:51:00"
+    }
+]
